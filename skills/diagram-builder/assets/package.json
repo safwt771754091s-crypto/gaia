@@ -16,7 +16,7 @@
     "verify": "node tools/verify.mjs"
   },
   "devDependencies": {
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.3.2",
     "playwright": "^1.44.0"
   }
 }
